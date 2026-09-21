@@ -159,4 +159,21 @@
 2026-09-16,2026-09-16 08:30:13,live_mock,plan_only,102970,KODEX_Securities,volbreak,0,스탑매수 시가+200원 (15:20 창에서 트리거 확인 후 제출),
 2026-09-17,2026-09-17 08:30:13,live_mock,plan_only,102970,KODEX_Securities,volbreak,0,스탑매수 시가+120원 (15:20 창에서 트리거 확인 후 제출),
 2026-09-17,2026-09-17 08:30:13,live_mock,plan_only,091180,KODEX_Auto,volbreak,0,스탑매수 시가+258원 (15:20 창에서 트리거 확인 후 제출),
-2026-09-17,2026-09-17 15:21:01,live_mock,buy_close,102970,KODEX_Securities,volbreak,78,"종가 매수 (비중 13.7%, 모형 체결가 17,695 — 실체결과의 차이가 슬리피지 실측)",0000032995
+2026-09-17,2026-09-17 15:21:01,live_mock,buy_close,102970,KODEX_Securities,volbreak,78,"종가 매수 (비중 13.7%, 모형 체결가 17,695 — 실체결과의 차이가 슬리피지 실측)",32995.0
+2026-09-18,2026-09-18 08:30:13,live_mock,sell_open,102970,KODEX_Securities,volbreak,78,1일 회전 청산 — 시가 매도 (진입 2026-09-17),153.0
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,091160,KODEX_Semicon,overnight,0,종가 조건부 매수 (15:20 창에서 양봉 확인 후 제출),
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,091160,KODEX_Semicon,volbreak,0,"스탑매수 시가+1,605원 (15:20 창에서 트리거 확인 후 제출)",
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,091180,KODEX_Auto,volbreak,0,스탑매수 시가+185원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,133690,TIGER_NASDAQ100,volbreak,0,스탑매수 시가+640원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,305720,KODEX_Battery,volbreak,0,스탑매수 시가+110원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-18,2026-09-18 08:30:13,live_mock,plan_only,122630,KODEX_Lev,volbreak,0,"스탑매수 시가+1,848원 (15:20 창에서 트리거 확인 후 제출)",
+2026-09-21,2026-09-21 08:50:14,live_mock,buy_open,133690,TIGER_NASDAQ100,breakout,7,시가 진입 신호 (비중 13.7%),773.0
+2026-09-21,2026-09-21 08:50:14,live_mock,plan_only,091160,KODEX_Semicon,overnight,0,종가 조건부 매수 (15:20 창에서 양봉 확인 후 제출),
+2026-09-21,2026-09-21 08:50:14,live_mock,plan_only,091160,KODEX_Semicon,volbreak,0,"스탑매수 시가+1,062원 (15:20 창에서 트리거 확인 후 제출)",
+2026-09-21,2026-09-21 08:50:14,live_mock,plan_only,102970,KODEX_Securities,volbreak,0,스탑매수 시가+188원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-21,2026-09-21 08:50:14,live_mock,plan_only,091180,KODEX_Auto,volbreak,0,스탑매수 시가+132원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-21,2026-09-21 08:50:14,live_mock,plan_only,305720,KODEX_Battery,volbreak,0,스탑매수 시가+168원 (15:20 창에서 트리거 확인 후 제출),
+2026-09-21,2026-09-21 15:21:01,live_mock,buy_close,091160,KODEX_Semicon,overnight,10,"종가 매수 (비중 13.7%, 모형 체결가 135,205 — 실체결과의 차이가 슬리피지 실측)",0000032968
+2026-09-21,2026-09-21 15:21:01,live_mock,plan_only,091160,KODEX_Semicon,volbreak,0,진입 신호 발동 — 동일 ETF 합산 캡(1슬롯)으로 매수 생략 (섀도 장부는 기록됨),
+2026-09-21,2026-09-21 15:21:01,live_mock,buy_close,102970,KODEX_Securities,volbreak,77,"종가 매수 (비중 13.7%, 모형 체결가 17,558 — 실체결과의 차이가 슬리피지 실측)",0000032982
+2026-09-21,2026-09-21 15:21:01,live_mock,buy_close,122630,KODEX_Lev,volbreak,6,"종가 매수 (비중 6.8%, 모형 체결가 112,482 — 실체결과의 차이가 슬리피지 실측)",0000032994
