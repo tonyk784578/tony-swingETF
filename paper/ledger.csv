@@ -239,3 +239,6 @@
 2026-12-03,SKHynix,nvda_down2 & gap_down,False,1286000,1339000,0.016601,,1.0
 2026-12-03,SKHynix,nvda_down2 & kospi_down,False,1286000,1339000,0.016601,,1.0
 2026-12-03,SKHynix,sox_down1 & nvda_down2,True,1286000,1339000,0.016601,0.039213,1.0
+2026-12-04,SKHynix,nvda_down2 & gap_down,False,1387000,1260000,0.041291,,0.5
+2026-12-04,SKHynix,nvda_down2 & kospi_down,False,1387000,1260000,0.041291,,0.5
+2026-12-04,SKHynix,sox_down1 & nvda_down2,False,1387000,1260000,0.041291,,0.5
